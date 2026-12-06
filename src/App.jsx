@@ -1,5 +1,5 @@
-import Footer from "./layout/Footer";
-import Header from "./layout/Header";
+import Footer from "./Components/layout/Footer";
+import Header from "./Components/layout/Header";
 
 export default function App() {
     return (
