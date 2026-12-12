@@ -1,6 +1,7 @@
 import Hero from "./Components/Hero";
 import Footer from "./Components/layout/Footer";
 import Header from "./Components/layout/Header";
+import ProjectForm from "./Components/ProjectForm";
 
 export default function App() {
     return (
@@ -9,6 +10,10 @@ export default function App() {
 
             <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">
                 <Hero />
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+                    <ProjectForm />
+                </div>
             </main>
 
             <Footer />
