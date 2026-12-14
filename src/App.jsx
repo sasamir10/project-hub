@@ -1,7 +1,7 @@
+import ProjectForm from "./Components/forms/ProjectForm";
 import Hero from "./Components/Hero";
 import Footer from "./Components/layout/Footer";
 import Header from "./Components/layout/Header";
-import ProjectForm from "./Components/ProjectForm";
 
 export default function App() {
     return (
