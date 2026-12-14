@@ -1,4 +1,4 @@
-export default function Button({ data }) {
+export default function InputForm({ data }) {
     return (
         <div>
             <label
